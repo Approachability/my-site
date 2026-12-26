@@ -3,39 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A simple starter website published with GitHub Pages.">
+  <meta name="description" content="A simple space to write a title and text.">
   <title>My Website</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home">My Website</a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <main class="writing-area">
+    <label for="title">Title</label>
+    <input id="title" name="title" type="text" placeholder="Write a title" autocomplete="off">
 
-  <main id="home">
-    <section class="hero">
-      <p class="eyebrow">YOUR CORNER OF THE INTERNET</p>
-      <h1>Make yourself at home.</h1>
-      <p class="intro">This is your new website. Change the words, colors, and links to make it yours.</p>
-      <a class="button" href="#about">Get started</a>
-    </section>
-
-    <section class="content" id="about">
-      <p class="eyebrow">A LITTLE ABOUT THIS SITE</p>
-      <h2>Made by you, one edit at a time.</h2>
-      <p>Replace this text with a few words about yourself, your idea, or what you want visitors to know. You can edit this page right on GitHub by opening <code>index.html</code> and choosing the pencil icon.</p>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>Say hello</h2>
-      <p>Add your email or a social link here when you're ready.</p>
-    </section>
+    <label for="text">Text</label>
+    <textarea id="text" name="text" placeholder="Paste or write your text here..."></textarea>
   </main>
-
-  <footer>Built with HTML and CSS · Published with GitHub Pages</footer>
 </body>
 </html>
